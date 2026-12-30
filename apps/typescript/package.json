@@ -16,15 +16,15 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1166.0",
-    "hono": "^4.13.17"
+    "@aws-sdk/client-dynamodb": "^3.1196.0",
+    "hono": "^5.0.5"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
+    "@types/aws-lambda": "^8.10.166",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "prettier": "^3.9.10",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
